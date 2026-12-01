@@ -1,5 +1,5 @@
 import java.util.*;
-public class Missingrange{
+public class MissingRange{
     public static void missingRange(int arr[]) {
         int lower=0;
         int upper=99;

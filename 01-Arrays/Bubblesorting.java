@@ -1,5 +1,5 @@
 import java.util.*;
-public class BubbleSort {
+public class Bubblesorting {
     public static void main(String[] args) {
         int arr[]={5,4,1,3,2};
         int n=arr.length;

@@ -1,5 +1,5 @@
 import java.util.*;
-public class ReverseArray {
+public class Reversing {
     public static void main(String[] args) {
         int arr[]={10,20,30,40};
         int i=0;
