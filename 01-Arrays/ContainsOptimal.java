@@ -2,11 +2,10 @@ import java.util.*;
 public class ContainsOptimal{
     public static boolean containsDuplicate(int arr[]) {
     HashSet<Integer> set =new HashSet<>();
-    for(int ar:arr){
-        if(set.contains(ar)){
+    for(int nums:arr){
+        if(!set.add(nums)){
             return true;
         }
-        set.add(ar);
     }
     return false;
     }
@@ -20,3 +19,6 @@ for (int i = 0; i < n; i++) {
     System.out.println(containsDuplicate(arr));
      }
   }
+
+
+
