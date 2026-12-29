@@ -8,7 +8,6 @@ public class TwoSum2{
                     return new int[]{i,j};
                 }
             }
-            
         }
         return new int[]{};
     }
